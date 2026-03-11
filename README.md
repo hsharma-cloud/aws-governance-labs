@@ -1,4 +1,4 @@
-# AWS Governance & IAM Labs
+# AWS Governance and Identity Access Management
 
 ## Overview
 This repository consolidates AWS governance and identity labs demonstrating
